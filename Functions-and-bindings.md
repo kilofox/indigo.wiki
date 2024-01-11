@@ -1,5 +1,3 @@
-# Bindings and functions
-
 Indigo doesn't differentiate between functions and bindings. They are both defined using the `let` keyword.
 
 ```julia
