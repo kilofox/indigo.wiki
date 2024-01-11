@@ -9,13 +9,13 @@ let main = println "Hello " : name
 
 The above code defines a binding `name` and a function `main`. The function `main` is called when the program is run.
 
-```julia`
+```julia
 let multiple_args (a: Int b: Int) => Int = a + b
 ```
 
 Functions can have multiple arguments. The above function adds two integers. Specifying the return type is optional, specifying parameter types is mandatory currently.
 
-```
+```julia
 let println (s: String) => IO = do
     print s
     print "\n"
