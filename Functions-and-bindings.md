@@ -9,6 +9,7 @@ The above code defines a binding `name` and a function `main`. The function `mai
 
 ```julia
 let multiple_args (a: Int b: Int) => Int = a + b
+let main = print (multiple_args 2, 3)
 ```
 
 Functions can have multiple arguments. The above function adds two integers. Specifying the return type is optional, specifying parameter types is mandatory currently.
