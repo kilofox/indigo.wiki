@@ -3,7 +3,7 @@
   * [Comments](./Comments)
   * [Structs and traits](./Structs-and-traits)
   * [FFI](./FFI)
-  * [Generics](./Generics.md)
+  * [Generics](./Generics)
   * Imports/Modules
   * Partial Functions
   * Type System
